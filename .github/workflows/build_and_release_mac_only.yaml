@@ -1,4 +1,4 @@
-name: Build and release Aseprite
+name: Build and release Aseprite mac silicon
 
 on:
   push:
